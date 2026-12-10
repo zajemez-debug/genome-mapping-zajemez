@@ -1,0 +1,11 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	ACBarrie_R1	/workspaces/genome-mapping-zajemez/QC_Reports/ACBarrie_R1_fastqc.zip
+FastQC	all_sections	ACBarrie_R2	/workspaces/genome-mapping-zajemez/QC_Reports/ACBarrie_R2_fastqc.zip
+FastQC	all_sections	Alsen_R1	/workspaces/genome-mapping-zajemez/QC_Reports/Alsen_R1_fastqc.zip
+FastQC	all_sections	Alsen_R2	/workspaces/genome-mapping-zajemez/QC_Reports/Alsen_R2_fastqc.zip
+FastQC	all_sections	Baxter_R1	/workspaces/genome-mapping-zajemez/QC_Reports/Baxter_R1_fastqc.zip
+FastQC	all_sections	Baxter_R2	/workspaces/genome-mapping-zajemez/QC_Reports/Baxter_R2_fastqc.zip
+FastQC	all_sections	Chara_R1	/workspaces/genome-mapping-zajemez/QC_Reports/Chara_R1_fastqc.zip
+FastQC	all_sections	Chara_R2	/workspaces/genome-mapping-zajemez/QC_Reports/Chara_R2_fastqc.zip
+FastQC	all_sections	Drysdale_R1	/workspaces/genome-mapping-zajemez/QC_Reports/Drysdale_R1_fastqc.zip
+FastQC	all_sections	Drysdale_R2	/workspaces/genome-mapping-zajemez/QC_Reports/Drysdale_R2_fastqc.zip
